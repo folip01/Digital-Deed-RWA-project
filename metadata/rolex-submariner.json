@@ -1,0 +1,32 @@
+{
+  "name": "Rolex Submariner #ABC123",
+  "description": "Production-grade RWA NFT representing ownership of a luxury Rolex Submariner dive watch. Part of Paul Folayan's Digital Deed project demonstrating real-world asset tokenization with KYC compliance.",
+  "image": "ipfs://QmVVxuPAYxcCyonBMezL7X1MrMLRZvKs3DhwAUDPZYj8VE",
+  "external_url": "https://github.com/folip01/digital-deed-rwa",
+  "attributes": [
+    {
+      "trait_type": "Brand",
+      "value": "Rolex"
+    },
+    {
+      "trait_type": "Model",
+      "value": "Submariner"
+    },
+    {
+      "trait_type": "Serial Number",
+      "value": "ABC123"
+    },
+    {
+      "trait_type": "Year",
+      "value": "2024"
+    },
+    {
+      "trait_type": "Condition",
+      "value": "New"
+    },
+    {
+      "trait_type": "Project",
+      "value": "RWA Training - Project 1"
+    }
+  ]
+}
